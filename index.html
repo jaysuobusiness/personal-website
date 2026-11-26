@@ -4,112 +4,216 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jason S. Portfolio</title>
-  <meta name="description" content="Portfolio of Jason S.">
+  <meta name="description" content="Jason S. — video editor, content creator, graphic designer and stock trader. Available for editing and design work.">
+  <meta name="theme-color" content="#0b0b0f">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
-      <a href="#" class="logo">JS</a>
-      <nav>
+      <a href="#top" class="logo">JS<span class="logo-dot"></span></a>
+      <nav class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#trading">Trading</a>
         <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
       </nav>
+      <a href="#contact" class="btn btn-primary btn-sm">Hire me</a>
     </div>
   </header>
 
-  <main>
+  <main id="top">
+    <!-- HERO -->
     <section class="hero container">
-      <div class="avatar" aria-hidden="true">JS</div>
-      <p class="eyebrow">Hi, I'm</p>
+      <div class="rec"><span class="rec-dot"></span>REC <span class="timecode" id="timecode">00:00:00:00</span></div>
       <h1>Jason S.</h1>
-      <p class="lead">Software engineer, builder, and lifelong learner. I like making things that are simple, useful, and a little bit delightful.</p>
+      <p class="roles">
+        <span>Video Editor</span><span>Content Creator</span><span>Graphic Designer</span><span>Stock Trader</span>
+      </p>
+      <p class="lead">I turn raw footage into scroll-stopping stories, and design the thumbnails and graphics that get them clicked.</p>
       <div class="actions">
-        <a href="#projects" class="btn btn-primary">See my work</a>
-        <a href="#contact" class="btn">Get in touch</a>
+        <a href="#contact" class="btn btn-primary">Start a project</a>
+        <a href="#work" class="btn"><span class="play" aria-hidden="true"></span>See the work</a>
       </div>
-    </section>
 
-    <section id="about" class="container section">
-      <h2>About</h2>
-      <div class="about-grid">
-        <div>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. I'm currently based in Your City, working on interesting problems at Some Company. Before that, I studied Something at Some University.</p>
-          <p>When I'm not at a keyboard, you'll find me hiking, reading, cooking, or trying out a new hobby I'll probably abandon in three weeks.</p>
+      <!-- decorative editing timeline -->
+      <div class="timeline-ui" aria-hidden="true">
+        <div class="ruler">
+          <span>00:00</span><span>00:15</span><span>00:30</span><span>00:45</span><span>01:00</span>
         </div>
-        <ul class="skills">
-          <li>JavaScript</li><li>TypeScript</li><li>Python</li><li>React</li>
-          <li>Node.js</li><li>SQL</li><li>Design</li><li>Cloud</li>
-        </ul>
+        <div class="track"><b>V2</b><div class="lane"><i class="clip c-yellow" style="left:8%;width:14%"></i><i class="clip c-yellow" style="left:55%;width:10%"></i></div></div>
+        <div class="track"><b>V1</b><div class="lane"><i class="clip c-purple" style="left:0;width:30%"></i><i class="clip c-purple" style="left:31%;width:22%"></i><i class="clip c-purple" style="left:54%;width:28%"></i><i class="clip c-purple" style="left:83%;width:17%"></i></div></div>
+        <div class="track"><b>A1</b><div class="lane"><i class="clip c-teal wave" style="left:0;width:82%"></i></div></div>
+        <div class="track"><b>A2</b><div class="lane"><i class="clip c-teal wave" style="left:20%;width:60%"></i></div></div>
+        <div class="playhead"></div>
       </div>
     </section>
 
-    <section id="projects" class="container section">
-      <h2>Projects</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Project One</h3>
-          <p>A short description of what this project does and why it's interesting.</p>
-          <div class="tags"><span>React</span><span>API</span></div>
-          <a href="#" class="link">View project &rarr;</a>
-        </article>
-        <article class="card">
-          <h3>Project Two</h3>
-          <p>A short description of what this project does and why it's interesting.</p>
-          <div class="tags"><span>Python</span><span>Data</span></div>
-          <a href="#" class="link">View project &rarr;</a>
-        </article>
-        <article class="card">
-          <h3>Project Three</h3>
-          <p>A short description of what this project does and why it's interesting.</p>
-          <div class="tags"><span>Node.js</span><span>CLI</span></div>
-          <a href="#" class="link">View project &rarr;</a>
-        </article>
+    <!-- WORK -->
+    <section id="work" class="container section">
+      <div class="section-head">
+        <p class="eyebrow">01 — Work</p>
+        <h2>Selected projects</h2>
+      </div>
+      <div class="filters" role="tablist">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="video">Video</button>
+        <button class="filter" data-filter="design">Design</button>
+      </div>
+      <div class="work-grid">
+        <a href="#" class="work-card" data-cat="video">
+          <div class="thumb g1"><span class="play-lg" aria-hidden="true"></span><span class="dur">12:48</span></div>
+          <h3>YouTube video edit</h3><p>Long-form · Pacing, color, sound design</p>
+        </a>
+        <a href="#" class="work-card" data-cat="video">
+          <div class="thumb g2 vertical"><span class="play-lg" aria-hidden="true"></span><span class="dur">0:45</span></div>
+          <h3>Short-form reel</h3><p>TikTok / Reels · Captions, hooks, motion</p>
+        </a>
+        <a href="#" class="work-card" data-cat="design">
+          <div class="thumb g3"><span class="thumb-label">THUMBNAIL</span></div>
+          <h3>Thumbnail set</h3><p>Design · High-CTR YouTube thumbnails</p>
+        </a>
+        <a href="#" class="work-card" data-cat="video">
+          <div class="thumb g4"><span class="play-lg" aria-hidden="true"></span><span class="dur">2:10</span></div>
+          <h3>Brand promo</h3><p>Commercial · Story, motion graphics</p>
+        </a>
+        <a href="#" class="work-card" data-cat="design">
+          <div class="thumb g5"><span class="thumb-label">BRAND KIT</span></div>
+          <h3>Creator brand kit</h3><p>Design · Logo, colors, channel art</p>
+        </a>
+        <a href="#" class="work-card" data-cat="design">
+          <div class="thumb g6"><span class="thumb-label">SOCIAL</span></div>
+          <h3>Social graphics</h3><p>Design · Posts, carousels, stories</p>
+        </a>
       </div>
     </section>
 
-    <section id="experience" class="container section">
-      <h2>Experience</h2>
-      <ol class="timeline">
-        <li>
-          <span class="when">2024 — Present</span>
-          <h3>Job Title · Company A</h3>
-          <p>What you do there and an accomplishment you're proud of.</p>
-        </li>
-        <li>
-          <span class="when">2022 — 2024</span>
-          <h3>Job Title · Company B</h3>
-          <p>What you did there and an accomplishment you're proud of.</p>
-        </li>
-        <li>
-          <span class="when">2018 — 2022</span>
-          <h3>Degree · University Name</h3>
-          <p>Field of study, honors, or activities.</p>
-        </li>
+    <!-- SERVICES -->
+    <section id="services" class="container section">
+      <div class="section-head">
+        <p class="eyebrow">02 — Services</p>
+        <h2>What I can make for you</h2>
+      </div>
+      <div class="services">
+        <article class="service">
+          <span class="service-icon">▶</span>
+          <h3>Video Editing</h3>
+          <p>Edits that hold attention from the first second to the last.</p>
+          <ul><li>YouTube long-form</li><li>TikTok, Reels &amp; Shorts</li><li>Color grading &amp; sound</li><li>Captions &amp; motion graphics</li></ul>
+        </article>
+        <article class="service">
+          <span class="service-icon">✦</span>
+          <h3>Content Creation</h3>
+          <p>From idea to upload: concepts built for the algorithm and the audience.</p>
+          <ul><li>Content strategy &amp; ideas</li><li>Scripting &amp; hooks</li><li>Filming direction</li><li>Repurposing long → short</li></ul>
+        </article>
+        <article class="service">
+          <span class="service-icon">◆</span>
+          <h3>Graphic Design</h3>
+          <p>Visuals that make people stop scrolling and click.</p>
+          <ul><li>YouTube thumbnails</li><li>Channel art &amp; brand kits</li><li>Social media graphics</li><li>Logos &amp; overlays</li></ul>
+        </article>
+      </div>
+
+      <ol class="process">
+        <li><span>01</span><h4>Brief</h4><p>You share footage, goals and references.</p></li>
+        <li><span>02</span><h4>First cut</h4><p>I deliver a full draft, fast.</p></li>
+        <li><span>03</span><h4>Revisions</h4><p>We fine-tune until it hits.</p></li>
+        <li><span>04</span><h4>Delivery</h4><p>Exported and ready for every platform.</p></li>
       </ol>
     </section>
 
-    <section id="contact" class="container section contact">
-      <h2>Contact</h2>
-      <p>I'm always happy to chat. The best way to reach me is by email.</p>
-      <a href="mailto:hello@example.com" class="btn btn-primary">hello@example.com</a>
-      <div class="socials">
-        <a href="https://github.com/jaysuobusiness">GitHub</a>
-        <a href="#">LinkedIn</a>
-        <a href="#">X / Twitter</a>
+    <!-- TRADING -->
+    <section id="trading" class="container section">
+      <div class="trading">
+        <div>
+          <p class="eyebrow">03 — Markets</p>
+          <h2>Off the timeline, on the charts</h2>
+          <p>Outside of editing, I trade stocks and share what I'm learning: chart breakdowns, market recaps and the habits that keep me disciplined. It's the same skill set as editing: patience, pattern recognition and knowing when to cut.</p>
+          <ul class="chips"><li>Chart breakdowns</li><li>Market recaps</li><li>Trading psychology</li><li>Learning in public</li></ul>
+          <p class="disclaimer">Not financial advice. All trading content is for educational and entertainment purposes only. Trading involves risk.</p>
+        </div>
+        <svg class="candles" viewBox="0 0 320 200" aria-hidden="true">
+          <g class="grid"><line x1="0" y1="50" x2="320" y2="50"/><line x1="0" y1="100" x2="320" y2="100"/><line x1="0" y1="150" x2="320" y2="150"/></g>
+          <g class="up"><line x1="30" y1="120" x2="30" y2="175"/><rect x="22" y="130" width="16" height="35"/></g>
+          <g class="dn"><line x1="65" y1="115" x2="65" y2="170"/><rect x="57" y="125" width="16" height="30"/></g>
+          <g class="up"><line x1="100" y1="95" x2="100" y2="160"/><rect x="92" y="105" width="16" height="45"/></g>
+          <g class="up"><line x1="135" y1="70" x2="135" y2="125"/><rect x="127" y="80" width="16" height="35"/></g>
+          <g class="dn"><line x1="170" y1="75" x2="170" y2="130"/><rect x="162" y="85" width="16" height="30"/></g>
+          <g class="up"><line x1="205" y1="55" x2="205" y2="120"/><rect x="197" y="65" width="16" height="45"/></g>
+          <g class="dn"><line x1="240" y1="50" x2="240" y2="100"/><rect x="232" y="60" width="16" height="25"/></g>
+          <g class="up"><line x1="275" y1="20" x2="275" y2="90"/><rect x="267" y="30" width="16" height="50"/></g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container section">
+      <div class="section-head">
+        <p class="eyebrow">04 — About</p>
+        <h2>Behind the edit</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm Jason, a video editor, content creator and graphic designer. I make content for my own channels and help other creators and brands look their best online.</p>
+          <p>Every project gets the same treatment: tight pacing, clean visuals, and a hook that earns the next second of attention.</p>
+        </div>
+        <div>
+          <p class="tools-label">Toolkit</p>
+          <ul class="chips">
+            <li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve</li><li>CapCut</li><li>Photoshop</li><li>Illustrator</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section">
+      <div class="contact">
+        <p class="eyebrow">05 — Contact</p>
+        <h2>Let's make something<br>people can't skip.</h2>
+        <p>Tell me about your project: footage, deadline and vibe. I'll get back to you quickly.</p>
+        <a href="mailto:hello@example.com" class="btn btn-primary btn-lg">hello@example.com</a>
+        <div class="socials">
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="container footer">
     <p>&copy; <span id="year"></span> Jason S.</p>
+    <p class="timecode">END OF REEL</p>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Running REC timecode (HH:MM:SS:FF at 24fps)
+    const tc = document.getElementById('timecode');
+    const start = performance.now();
+    const pad = n => String(n).padStart(2, '0');
+    (function tick(now) {
+      const t = (now - start) / 1000;
+      const f = Math.floor((t % 1) * 24);
+      const s = Math.floor(t);
+      tc.textContent = `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}:${pad(f)}`;
+      requestAnimationFrame(tick);
+    })(start);
+
+    // Work filters
+    const buttons = document.querySelectorAll('.filter');
+    const cards = document.querySelectorAll('.work-card');
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.toggle('active', b === btn));
+      const f = btn.dataset.filter;
+      cards.forEach(c => c.hidden = f !== 'all' && c.dataset.cat !== f);
+    }));
+  </script>
 </body>
 </html>
