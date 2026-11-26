@@ -58,33 +58,33 @@
         <p class="eyebrow">01 — Work</p>
         <h2>Selected projects</h2>
       </div>
-      <div class="filters" role="tablist">
-        <button class="filter active" data-filter="all">All</button>
-        <button class="filter" data-filter="video">Video</button>
-        <button class="filter" data-filter="design">Design</button>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="video" aria-pressed="false">Video</button>
+        <button class="filter" data-filter="design" aria-pressed="false">Design</button>
       </div>
       <div class="work-grid">
-        <a href="#" class="work-card" data-cat="video">
+        <a href="#work" class="work-card" data-cat="video">
           <div class="thumb g1"><span class="play-lg" aria-hidden="true"></span><span class="dur">12:48</span></div>
           <h3>YouTube video edit</h3><p>Long-form · Pacing, color, sound design</p>
         </a>
-        <a href="#" class="work-card" data-cat="video">
+        <a href="#work" class="work-card" data-cat="video">
           <div class="thumb g2 vertical"><span class="play-lg" aria-hidden="true"></span><span class="dur">0:45</span></div>
           <h3>Short-form reel</h3><p>TikTok / Reels · Captions, hooks, motion</p>
         </a>
-        <a href="#" class="work-card" data-cat="design">
+        <a href="#work" class="work-card" data-cat="design">
           <div class="thumb g3"><span class="thumb-label">THUMBNAIL</span></div>
           <h3>Thumbnail set</h3><p>Design · High-CTR YouTube thumbnails</p>
         </a>
-        <a href="#" class="work-card" data-cat="video">
+        <a href="#work" class="work-card" data-cat="video">
           <div class="thumb g4"><span class="play-lg" aria-hidden="true"></span><span class="dur">2:10</span></div>
           <h3>Brand promo</h3><p>Commercial · Story, motion graphics</p>
         </a>
-        <a href="#" class="work-card" data-cat="design">
+        <a href="#work" class="work-card" data-cat="design">
           <div class="thumb g5"><span class="thumb-label">BRAND KIT</span></div>
           <h3>Creator brand kit</h3><p>Design · Logo, colors, channel art</p>
         </a>
-        <a href="#" class="work-card" data-cat="design">
+        <a href="#work" class="work-card" data-cat="design">
           <div class="thumb g6"><span class="thumb-label">SOCIAL</span></div>
           <h3>Social graphics</h3><p>Design · Posts, carousels, stories</p>
         </a>
@@ -164,7 +164,7 @@
         <div>
           <p class="tools-label">Toolkit</p>
           <ul class="chips">
-            <li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve</li><li>CapCut</li><li>Photoshop</li><li>Illustrator</li>
+            <li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve</li><li>Photoshop</li>
           </ul>
         </div>
       </div>
@@ -176,11 +176,12 @@
         <p class="eyebrow">05 — Contact</p>
         <h2>Let's make something<br>people can't skip.</h2>
         <p>Tell me about your project: footage, deadline and vibe. I'll get back to you quickly.</p>
-        <a href="mailto:hello@example.com" class="btn btn-primary btn-lg">hello@example.com</a>
+        <a href="mailto:jaysuobusiness@gmail.com" class="btn btn-primary btn-lg">jaysuobusiness@gmail.com</a>
         <div class="socials">
-          <a href="#" aria-label="YouTube">YouTube</a>
-          <a href="#" aria-label="TikTok">TikTok</a>
-          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="https://www.youtube.com/@jaysuo" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.tiktok.com/@jaysuo" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.twitch.tv/mrjaysuo" target="_blank" rel="noopener">Twitch</a>
+          <a href="https://www.instagram.com/mrjaysuo" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
     </section>
@@ -210,7 +211,7 @@
     const buttons = document.querySelectorAll('.filter');
     const cards = document.querySelectorAll('.work-card');
     buttons.forEach(btn => btn.addEventListener('click', () => {
-      buttons.forEach(b => b.classList.toggle('active', b === btn));
+      buttons.forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-pressed', b === btn); });
       const f = btn.dataset.filter;
       cards.forEach(c => c.hidden = f !== 'all' && c.dataset.cat !== f);
     }));
