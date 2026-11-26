@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name</title>
+  <meta name="description" content="Personal website of Your Name.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">YN</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="avatar" aria-hidden="true">YN</div>
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Your Name</h1>
+      <p class="lead">Software engineer, builder, and lifelong learner. I like making things that are simple, useful, and a little bit delightful.</p>
+      <div class="actions">
+        <a href="#projects" class="btn btn-primary">See my work</a>
+        <a href="#contact" class="btn">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. I'm currently based in Your City, working on interesting problems at Some Company. Before that, I studied Something at Some University.</p>
+          <p>When I'm not at a keyboard, you'll find me hiking, reading, cooking, or trying out a new hobby I'll probably abandon in three weeks.</p>
+        </div>
+        <ul class="skills">
+          <li>JavaScript</li><li>TypeScript</li><li>Python</li><li>React</li>
+          <li>Node.js</li><li>SQL</li><li>Design</li><li>Cloud</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A short description of what this project does and why it's interesting.</p>
+          <div class="tags"><span>React</span><span>API</span></div>
+          <a href="#" class="link">View project &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>A short description of what this project does and why it's interesting.</p>
+          <div class="tags"><span>Python</span><span>Data</span></div>
+          <a href="#" class="link">View project &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>A short description of what this project does and why it's interesting.</p>
+          <div class="tags"><span>Node.js</span><span>CLI</span></div>
+          <a href="#" class="link">View project &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="container section">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2024 — Present</span>
+          <h3>Job Title · Company A</h3>
+          <p>What you do there and an accomplishment you're proud of.</p>
+        </li>
+        <li>
+          <span class="when">2022 — 2024</span>
+          <h3>Job Title · Company B</h3>
+          <p>What you did there and an accomplishment you're proud of.</p>
+        </li>
+        <li>
+          <span class="when">2018 — 2022</span>
+          <h3>Degree · University Name</h3>
+          <p>Field of study, honors, or activities.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="container section contact">
+      <h2>Contact</h2>
+      <p>I'm always happy to chat. The best way to reach me is by email.</p>
+      <a href="mailto:hello@example.com" class="btn btn-primary">hello@example.com</a>
+      <div class="socials">
+        <a href="https://github.com/jaysuobusiness">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">X / Twitter</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>&copy; <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
